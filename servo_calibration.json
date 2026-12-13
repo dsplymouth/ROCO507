@@ -1,0 +1,26 @@
+{
+  "eye_left": {
+    "min": 80.0,
+    "neutral": 95.0,
+    "max": 95.0,
+    "invert": false
+  },
+  "eye_right": {
+    "min": 90.0,
+    "neutral": 90.0,
+    "max": 100.0,
+    "invert": true
+  },
+  "brow_left": {
+    "min": 80.0,
+    "neutral": 90.0,
+    "max": 90.0,
+    "invert": true
+  },
+  "brow_right": {
+    "min": 90.0,
+    "neutral": 90.0,
+    "max": 100.0,
+    "invert": false
+  }
+}

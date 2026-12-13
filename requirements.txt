@@ -1,0 +1,6 @@
+opencv-python>=4.10.0
+numpy>=1.26.0
+requests>=2.31.0
+pyttsx3>=2.90
+SpeechRecognition>=3.10.0
+# pyserial>=3.5  # Uncomment when connecting ESP32 over USB Serial (--port COMx)
